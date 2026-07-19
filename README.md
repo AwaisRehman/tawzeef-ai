@@ -11,7 +11,7 @@ tailored rewrites, a skill roadmap — then practice the interview by voice.
 `React` · `Node.js / Express` · `Claude API` · `Web Speech API` · `Capacitor (Android)`
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21445883.svg)](https://doi.org/10.5281/zenodo.21445883)
 [![Node](https://img.shields.io/badge/Node.js-%E2%89%A518-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![Made for](https://img.shields.io/badge/Made%20for-Saudi%20job%20market%20%F0%9F%87%B8%F0%9F%87%A6-14683a)](#why-this-exists)
@@ -166,8 +166,8 @@ If you use or build on this work, please cite it via the Zenodo archive:
   year      = {2026},
   publisher = {Zenodo},
   version   = {v1.0.0},
-  doi       = {10.5281/zenodo.XXXXXXX},
-  url       = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi       = {10.5281/zenodo.21445884},
+  url       = {https://doi.org/10.5281/zenodo.21445884}
 }
 ```
 
