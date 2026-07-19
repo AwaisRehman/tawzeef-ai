@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d4527"/>
+      <stop offset="1" stop-color="#178a4c"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)"/>
+  <!-- ta' bowl as a gauge: white track -->
+  <path d="M 14 30 C 14 47, 50 47, 50 30" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <!-- gold progress segment on the gauge -->
+  <path d="M 38.5 41.2 C 45 39.2, 50 35.5, 50 30" fill="none" stroke="#c9a227" stroke-width="6" stroke-linecap="round"/>
+  <!-- ta' dots -->
+  <circle cx="26.5" cy="19" r="3.6" fill="#ffffff"/>
+  <circle cx="37.5" cy="19" r="3.6" fill="#c9a227"/>
+</svg>

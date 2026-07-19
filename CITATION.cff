@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Tawzeef AI — توظيف: Bilingual agentic AI career coach for the Saudi job market"
+authors:
+  - family-names: "Rehman"
+    given-names: "Awais Ur"
+    affiliation: "Registered Software Specialist, Saudi Council of Engineers"
+version: "1.0.0"
+date-released: "2026-07-20"
+license: MIT
+repository-code: "https://github.com/AwaisRehman/tawzeef-ai"
+url: "https://github.com/YOUR-USERNAME/tawzeef-ai"
+doi: "10.5281/zenodo.XXXXXXX"
+abstract: >
+  Tawzeef AI is a bilingual (Arabic/English) agentic AI career coach built for
+  the Saudi job market. It matches a candidate's CV against a specific job ad,
+  produces an honest ATS-style match score with strengths, gaps, and missing
+  keywords, then agentically acts on its own analysis to regenerate a full
+  improved CV using only the candidate's real experience. It also generates a
+  tailored voice-based mock interview with scored feedback. Built with React,
+  Node.js/Express, and Anthropic's Claude API, with full Arabic RTL support
+  and awareness of Saudization (Nitaqat) and Qiwa market context.
+keywords:
+  - artificial-intelligence
+  - agentic-ai
+  - career-coaching
+  - cv-analysis
+  - ats
+  - saudi-arabia
+  - arabic
+  - claude-api
+  - react
+  - nodejs
