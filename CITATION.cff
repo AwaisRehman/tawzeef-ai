@@ -10,8 +10,8 @@ version: "1.0.0"
 date-released: "2026-07-20"
 license: MIT
 repository-code: "https://github.com/AwaisRehman/tawzeef-ai"
-url: "https://github.com/YOUR-USERNAME/tawzeef-ai"
-doi: "10.5281/zenodo.XXXXXXX"
+url: "https://github.com/AwaisRehman/tawzeef-ai"
+doi: "10.5281/zenodo.21445884"
 abstract: >
   Tawzeef AI is a bilingual (Arabic/English) agentic AI career coach built for
   the Saudi job market. It matches a candidate's CV against a specific job ad,
