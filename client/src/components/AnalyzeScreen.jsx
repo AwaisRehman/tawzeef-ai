@@ -2,6 +2,8 @@ import { useRef, useState } from "react";
 import { api } from "../api";
 import { SAMPLES } from "../samples";
 import ScoreGauge from "./ScoreGauge";
+import ConfirmDialog from "./ConfirmDialog";
+
 
 /** Tiny Markdown renderer for the improved CV (headers, bullets, bold). */
 function bold(text) {
@@ -39,6 +41,7 @@ export default function AnalyzeScreen({ t, lang, cvText, setCvText, jobText, set
   const [improving, setImproving] = useState(false);
   const [copied, setCopied] = useState(false);
   const fileRef = useRef();
+  const [confirmOpen, setConfirmOpen] = useState(false);
 
   async function onPdf(e) {
     const file = e.target.files?.[0];
@@ -66,15 +69,21 @@ export default function AnalyzeScreen({ t, lang, cvText, setCvText, jobText, set
   }
 
   function resetAll() {
-    if (!window.confirm(t.clearConfirm)) return;
-    setCvText("");
-    setJobText("");
-    setResult(null);
-    setImprovedCv("");
-    setError("");
-    setCopied(false);
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
+  setConfirmOpen(true);
+}
+
+function doReset() {
+  setConfirmOpen(false);
+  setCvText("");
+  setJobText("");
+  setResult(null);
+  setImprovedCv("");
+  setError("");
+  setCopied(false);
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+
 
   async function run() {
     if (!cvText.trim() || !jobText.trim()) return setError(t.needBoth);
@@ -269,6 +278,16 @@ export default function AnalyzeScreen({ t, lang, cvText, setCvText, jobText, set
           </div>
         </div>
       )}
+
+                <ConfirmDialog
+            open={confirmOpen}
+            title={t.clearTitle}
+            message={t.clearConfirm}
+            confirmLabel={t.clearYes}
+            cancelLabel={t.clearNo}
+            onConfirm={doReset}
+            onCancel={() => setConfirmOpen(false)}
+          />
     </div>
   );
 }

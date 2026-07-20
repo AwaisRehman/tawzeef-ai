@@ -95,6 +95,9 @@ export const STRINGS = {
     copyCv: "Copy",
     copied: "Copied ✓",
     savePdf: "Save report as PDF",
+    clearTitle: "Start over?",
+    clearYes: "Yes, clear everything",
+    clearNo: "Keep my work",
   },
   ar: {
     appName: "توظيف", appNameAlt: "Tawzeef",
@@ -192,6 +195,9 @@ export const STRINGS = {
     copyCv: "نسخ",
     copied: "تم النسخ ✓",
     savePdf: "حفظ التقرير PDF",
+    clearTitle: "البدء من جديد؟",
+    clearYes: "نعم، امسح كل شيء",
+    clearNo: "الاحتفاظ بعملي",
   },
 };
 
